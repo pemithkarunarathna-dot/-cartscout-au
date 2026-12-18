@@ -1,0 +1,16 @@
+{
+  "name": "CartScout.au",
+  "short_name": "CartScout",
+  "description": "Live Australian price comparison across 34 stores with $/100g unit math",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

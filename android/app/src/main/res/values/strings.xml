@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CartScout.au</string>
+    <string name="title_activity_main">CartScout.au</string>
+    <string name="package_name">au.cartscout.app</string>
+    <string name="custom_url_scheme">au.cartscout.app</string>
+</resources>
