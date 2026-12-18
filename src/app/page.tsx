@@ -1,7 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
 import { ALL_SEASONS, getActiveSeason, SeasonalIllustration, GlobalSeasonalParticles } from "./SeasonalDecor";
-import { SEASONAL_THEMES, detectCurrentSeason } from "./seasons";
 
 interface Product {
   title: string;
@@ -43,7 +42,7 @@ function getUnitInfo(title: string, price: number) {
 }
 
 export default function Home() {
-  const [season, setSeason] = useState(() => detectCurrentSeason());
+  const [season, setSeason] = useState(() => getActiveSeason());
   const [query, setQuery] = useState("");
   const [selectedStores, setSelectedStores] = useState<string[]>([]);
   const [showStoreDrawer, setShowStoreDrawer] = useState(false);
